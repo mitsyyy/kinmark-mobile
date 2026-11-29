@@ -1,0 +1,39 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyCMARnr9_muF9sNagn_IHBDX3SIa_kgdIw",
+        "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "kinmark-41eee.firebaseapp.com",
+        "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "kinmark-41eee",
+        "EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET": "kinmark-41eee.firebasestorage.app",
+        "EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID": "243088705195",
+        "EXPO_PUBLIC_FIREBASE_APP_ID": "1:243088705195:web:8171a484279e2dbd0559ee",
+        "EXPO_PUBLIC_WEB_BASE_URL": "https://kinmark-web.vercel.app"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyCMARnr9_muF9sNagn_IHBDX3SIa_kgdIw",
+        "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "kinmark-41eee.firebaseapp.com",
+        "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "kinmark-41eee",
+        "EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET": "kinmark-41eee.firebasestorage.app",
+        "EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID": "243088705195",
+        "EXPO_PUBLIC_FIREBASE_APP_ID": "1:243088705195:web:8171a484279e2dbd0559ee",
+        "EXPO_PUBLIC_WEB_BASE_URL": "https://kinmark-web.vercel.app"
+      }
+    }
+  }
+}
